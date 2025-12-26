@@ -1,0 +1,30 @@
+{
+  "name": "roottrust-ai",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "deploy:local": "hardhat run scripts/deploy.ts --network hardhat",
+    "deploy:testnet": "hardhat run scripts/deploy.ts --network rootstock_testnet",
+    "deploy:mainnet": "hardhat run scripts/deploy.ts --network rootstock_mainnet",
+    "verify:testnet": "CHAIN_ID=31 hardhat run scripts/verify.ts --network rootstock_testnet",
+    "verify:mainnet": "CHAIN_ID=30 hardhat run scripts/verify.ts --network rootstock_mainnet",
+    "check": "hardhat run scripts/check-deployment.ts",
+    "node": "hardhat node",
+    "clean": "hardhat clean"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "hardhat": "^2.27.1"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0",
+    "dotenv": "^17.2.3"
+  }
+}
